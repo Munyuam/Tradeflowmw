@@ -1,0 +1,154 @@
+.business-header {
+    padding: 2rem 0;
+    border-bottom: 1px solid #eee;
+}
+
+.business-avatar {
+    width: 120px;
+    height: 120px;
+    margin: 0 auto 1rem;
+    border: 5px solid white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+}
+
+.business-logo {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.business-title {
+    font-weight: 700;
+    color: #333;
+}
+
+.business-location {
+    color: #6c757d;
+    font-size: 1.1rem;
+}
+
+.gallery-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: rgb(242, 239, 239);
+    border-bottom: 2px solid black;
+    padding: 10px;
+    border-top-left-radius: 2px;
+    border-top-right-radius: 2px;
+}
+
+.gallery-title {
+    font-size: 1.5rem;
+    font-weight: 600;
+    color: #333;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+    gap: 20px;
+}
+
+.gallery-item {
+    position: relative;
+    border-radius: 4px;
+    overflow: hidden;
+    /* box-shadow: 0 3px 10px rgba(0,0,0,0.1); */
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+    aspect-ratio: 1/1;
+}
+
+.gallery-item:hover {
+    box-shadow: 0 5px 15px rgba(0,0,0,0.2);
+}
+
+.gallery-item-inner {
+    width: 100%;
+    height: 100%;
+    position: relative;
+}
+
+.gallery-image {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform 0.5s ease;
+}
+
+.gallery-overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    right: 0;
+    bottom: 0;
+    background: rgba(0,0,0,0.5);
+    color: white;
+    opacity: 0;
+    transition: opacity 0.3s ease;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 1rem;
+}
+
+.gallery-item:hover .gallery-overlay {
+    opacity: 1;
+}
+
+.gallery-caption p {
+    font-size: 0.9rem;
+    margin-bottom: 0;
+    display: -webkit-box;
+    -webkit-line-clamp: 3;
+    -webkit-box-orient: vertical;
+    overflow: hidden;
+}
+
+.gallery-meta {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.post-date {
+    font-size: 0.8rem;
+}
+
+.view-btn {
+    padding: 0.25rem 0.5rem;
+    font-size: 0.8rem;
+}
+
+.empty-gallery {
+    background-color: #f8f9fa;
+    border-radius: 8px;
+}
+
+#previewModalImage {
+    max-height: 70vh;
+    object-fit: contain;
+}
+.posts-btn{
+    border: 2px solid lightgrey;
+}
+.posts-btn:hover{
+      border: 2px solid lightgrey;
+  
+}
+@media (min-width: 768px) and (max-width:1024px){
+        .image-gallery{
+            width: 70%;
+        }
+}
+@media (max-width: 768px) {
+    .gallery-grid {
+        grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+        gap: 10px;
+    }
+    
+    .business-avatar {
+        width: 80px;
+        height: 80px;
+    }
+}

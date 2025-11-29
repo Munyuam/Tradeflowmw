@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>TradeFlow - Welcome</title>
+    <link rel="stylesheet" href="public/css/style.css">
+      <!-- Bootstrap CSS -->
+    <link href="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/css/bootstrap.min.css" rel="stylesheet">
+    <!-- jQuery 3.5.1 -->
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.5.1/jquery.min.js"></script>
+    <!-- Bootstrap JS -->
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.1.1/js/bootstrap.min.js"></script>
+    <link rel="stylesheet" href="https://unpkg.com/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://unpkg.com/bs-brain@2.0.4/components/registrations/registration-3/assets/css/registration-3.css">
+    <!-- Font Awesome CSS -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <!-- link to micromodals.js -->
+    <script src="https://cdn.jsdelivr.net/npm/micromodal@0.4.10/dist/micromodal.min.js"></script>
+    <!-- sweetaler2 modals -->
+    <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11"></script>
+    <!-- JavaScript -->
+    <script src="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/alertify.min.js"></script>
+    <!-- CSS -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/alertify.min.css"/>
+    <!-- Default theme -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/themes/default.min.css"/>
+    <!-- Semantic UI theme -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/themes/semantic.min.css"/>
+    <!-- Bootstrap theme -->
+    <link rel="stylesheet" href="//cdn.jsdelivr.net/npm/alertifyjs@1.14.0/build/css/themes/bootstrap.min.css"/>
+    <!-- svg file -->
+    <link rel="icon" href="assests/imgs/TradeFlowFavicon & Brand Mark.svg" type="image/svg">
+    <link rel="stylesheet" href="assests/css/style.css">
+</head>
+<body>
+
+<header>
+    <!-- Video Background Container -->
+    <div class="video-background">
+        <video autoplay muted loop playsinline poster="public/images/video-poster.jpg">
+            <source src="public/images/banner.mp4" type="video/mp4">
+            <!-- Fallback for older browsers -->
+            <img src="public/images/banner.mp4" alt="Background">
+        </video>
+        <div class="video-overlay"></div>
+    </div>
+
+    <div class="loader" id="loader">
+        <img src="public/icons/0012.gif" alt="loader">
+    </div>
+
+    <!-- Your Existing Content -->
+    <nav>
+        <div class="logo" id="nav-logo">
+            <img src="public/images/1727994859_66ff1beb76380.png" alt="tradeflow-logo">
+        </div>
+
+        <div class="auth-buttons">
+            <button class="btn-login" onclick="login();">Log In</button>
+            <button class="btn-signup" onclick="loadsearch();">Search</button>
+        </div>
+    </nav>
+
+    <section class="banner">
+        <div class="banner-content">
+            <p><h1 class="titles">DISCOVER</h1></p>
+            <p class="sub-text"><span  class="titles ">Every Place of Business With a Smile</span></p>
+            <button class="btn-signin" onclick="loadsearch()">Search Businesses</button>
+        </div>
+    </section>
+</header>
+<!-- https://i.pinimg.com/originals/90/69/ac/9069acd76404bfcdf0514fdeaa31c1f0.gif -->
+ <!-- Banner Section -->
+<div class="av-title"> <h1>Businesses by Category</h1>
+</div>
+<div class="slider-container">
+    <div class="slider">
+        <!-- Electronics -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/responsive.png" alt="Electronics Icon">
+                <p>Electronics</p>
+            </div>
+        </div>
+        <!-- Clothing -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/dress.png" alt="Clothing Icon">
+                <p>Clothing</p>
+            </div>
+        </div>
+        <!-- Health & Beauty -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/personal-hygiene.png" alt="Health & Beauty Icon">
+                <p>Health & Beauty</p>
+            </div>
+        </div>
+        <!-- School Essentials -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/book.png" alt="School Essentials Icon">
+                <p>School Essentials</p>
+            </div>
+        </div>
+        <!-- Hostels -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/bunk.png" alt="Hostels Icon">
+                <p>Accomodation</p>
+            </div>
+        </div>
+        <!-- Transportation -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/bus.png" alt="Transportation Icon">
+                <p>Transportation</p>
+            </div>
+        </div>
+        <!-- Events -->
+        <div class="slider-item">
+            <div class="category-card">
+                <img src="public/icons/calendar.png" alt="Events Icon">
+                <p>Events</p>
+            </div>
+        </div>
+    </div>
+</div>
+
+<div class="sliding-logos">
+  <div class="sliding-logo_items">
+    <!-- Electronics -->
+    <img src="https://logo.clearbit.com/anker.com" alt="Anker">
+    <img src="https://logo.clearbit.com/logitech.com" alt="Logitech">
+    
+    <!-- Clothing -->
+    <img src="https://logo.clearbit.com/uniqlo.com" alt="Uniqlo">
+    <img src="https://logo.clearbit.com/hm.com" alt="H&M">
+    
+    <!-- Health & Beauty -->
+    <img src="https://logo.clearbit.com/thebodyshop.com" alt="The Body Shop">
+    <img src="https://logo.clearbit.com/ulta.com" alt="Ulta Beauty">
+    
+    <!-- School Essentials -->
+    <img src="https://logo.clearbit.com/moleskine.com" alt="Moleskine">
+    <img src="https://logo.clearbit.com/pilotpen.com" alt="Pilot">
+    
+    <!-- Accommodation -->
+    <img src="https://logo.clearbit.com/choicehotels.com" alt="Choice Hotels">
+    <img src="https://logo.clearbit.com/redroof.com" alt="Red Roof Inn">
+    
+    <!-- Transportation -->
+    <img src="https://logo.clearbit.com/lyft.com" alt="Lyft">
+    <img src="https://logo.clearbit.com/limebike.com" alt="Lime">
+    
+    <!-- Events -->
+    <img src="https://logo.clearbit.com/eventbrite.com" alt="Eventbrite">
+    <img src="https://logo.clearbit.com/meetup.com" alt="Meetup">
+  </div>
+  <div class="sliding-logo_items">
+    <!-- Repeated for seamless animation -->
+    <img src="https://logo.clearbit.com/anker.com" alt="Anker">
+    <img src="https://logo.clearbit.com/logitech.com" alt="Logitech">
+    <img src="https://logo.clearbit.com/uniqlo.com" alt="Uniqlo">
+    <img src="https://logo.clearbit.com/hm.com" alt="H&M">
+    <img src="https://logo.clearbit.com/thebodyshop.com" alt="The Body Shop">
+    <img src="https://logo.clearbit.com/ulta.com" alt="Ulta Beauty">
+    <img src="https://logo.clearbit.com/moleskine.com" alt="Moleskine">
+    <img src="https://logo.clearbit.com/pilotpen.com" alt="Pilot">
+    <img src="https://logo.clearbit.com/choicehotels.com" alt="Choice Hotels">
+    <img src="https://logo.clearbit.com/redroof.com" alt="Red Roof Inn">
+    <img src="https://logo.clearbit.com/lyft.com" alt="Lyft">
+    <img src="https://logo.clearbit.com/limebike.com" alt="Lime">
+    <img src="https://logo.clearbit.com/eventbrite.com" alt="Eventbrite">
+    <img src="https://logo.clearbit.com/meetup.com" alt="Meetup">
+  </div>
+</div>
+    <!-- Footer -->
+    <footer>
+        <h2>Discover What's New</h2>
+        <p>Stay updated with the latest features and enhancement on TradeFlow. See what's new and how it benefits you.</p>
+            <input type="email" id="emailInput" placeholder="Enter your Email Address" required>
+            <button type="submit" onclick="subscribeToNewsletter();" >Get started</button>
+            <p class="server-message-error" id="server-message-error" style="color: red;"></p>
+            <p class="server-message-success" id="server-message-success" style='color: green;'></p>
+    </footer>
+
+<script src="public/js/script.js"></script>
+<script src="https://code.jquery.com/jquery-3.6.0.min.js"></script>
+</body>
+</html>

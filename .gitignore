@@ -1,0 +1,53 @@
+# OS / Editor specific
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+
+# Composer
+/vendor/
+/composer.lock
+
+# Environment files
+.env
+.env.*
+!.env.example
+
+# Logs
+*.log
+logs/
+error_log
+
+public/images/banner-vid.mov
+public/images/banner.mp4
+*.mp4
+*.mov
+
+
+
+# Cache
+cache/
+tmp/
+*.cache
+
+# Sessions
+session/
+sessions/
+
+# Uploads (if you store runtime uploads inside the repo)
+uploads/
+storage/
+public/uploads/
+
+# PHPUnit
+.phpunit.result.cache
+
+# Node (if using frontend tooling)
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Build artifacts
+/dist/
+build/

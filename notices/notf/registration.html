@@ -1,0 +1,135 @@
+
+<!DOCTYPE html>
+<html>
+    <head>
+    <title>register</title>
+    <meta charset="UTF-8">
+    </head>
+        <style>
+        *{
+            margin: 0;
+            padding: 0;
+            font-family: 'poppins',Sans-Serif;
+           
+        }
+        body{
+            align-self: center;
+            justify-content: center;
+            display: flex;
+            justify-items: center;
+            align-self: center;
+            min-height: 100vh;
+            background:black;
+        }
+        .box{
+            align-self: center;
+            position: relative;
+            width: 360px;
+            height: 520px;
+            background:  transparent;
+            border-radius: 8px;
+            overflow: none;
+            border: 10px;
+            border-color: #fff;
+        }
+        form{
+            position: absolute;
+            inset: 4px;
+            background:transparent;
+            padding: 45px 15px;
+            border-radius: 8px;
+            z-index: 2;
+            display: flex;
+            flex-direction: column;
+            padding-bottom: 50px;
+        }
+        h2{
+            color:#3fd371 ;
+            font-weight: bold;
+            text-align-last: center;
+            letter-spacing: 0.1em;
+        }
+       
+       
+         .links{
+              display: flex;
+              justify-content: space-between;
+          }
+          a{
+              margin-block: 10px 0;
+             font-size: 0.75em;
+             color:#fff;
+             text-decoration: none;
+             font-weight: bold;
+          }
+         a:hover
+            {
+                color: #3fd371;
+            }
+            input[type="submit"]
+            {
+                border: none;
+                outline: none;
+                padding: 9px 25px;
+                background: #3fd371;
+                cursor: pointer;
+                font-size: 0.9em;
+                border-radius: 4px;
+                font-weight: 600;
+                width: 100px;
+                margin-top: 10px;
+                color: white;
+                height: 35px;
+            }
+            .box form input[type="submit"]:active
+            {
+                
+                background-color: #fff;
+            }
+            p{
+                color:#3fd371;
+                font-size: 14px;
+                font-weight: bold;
+            }
+             input{
+                
+                width: 320px;
+                height: 30px;
+                border-radius: 10px;
+                border-color: #fff;
+                background: none;
+                color: #fff;
+                
+            }
+            
+    </style>
+
+      <body>
+       
+        <div class="box">
+            <span class="borderline"></span>
+          <form action="user-reg.php" method="post" >
+              <h2>Register</h2>
+              <div class="form">
+                <br>
+                <P>Fullname</P>
+                  <input type="text" name="fname" required="required">
+                    </div>
+              
+                    <div class="form">
+                        <br>
+                        <p>Email Address</p>
+                  <input type="email" name="email" required="required">
+                      </div>
+              <div class="form">
+                        <br>
+                        <p>password</p>
+                  <input type="password" name="pass" required="required">
+              </div>
+              <br>
+              <input type="submit" name="submit" value="register">
+              <br>
+          </form>  
+        </div>
+    </body>
+</html>

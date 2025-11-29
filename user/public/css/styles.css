@@ -1,0 +1,47 @@
+:root {
+    --primary-color: #1e3a8a; /* Dark Blue */
+    --secondary-color: #1ca7e0; /* Light Blue */
+    --background-color: #f1f8fe; /* Light Background */
+    --text-color: #2d3748; /* Dark Gray */
+    --white-color: #ffffff; /* White */
+    --button-hover-color: #1466a3; /* Darker Light Blue */
+}
+
+.profile-header {
+    display: flex;
+    align-items: center;
+    padding: 20px;
+    background-color: #f8f9fa;
+    border-radius: 8px;
+    margin-top: 20px;
+    
+}
+.profile-header img {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    margin-right: 20px;
+}
+.tab-content {
+    padding: 20px;
+    background-color: #ffffff;
+    border-radius: 8px;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+}
+.profile-picture {
+    width: 80px;
+    height: 80px;
+    border-radius: 50%;
+    background-color: var(--secondary-color);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    color: var(--white-color);
+    font-weight: bold;
+    font-size: 24px;
+    margin-right: 20px;
+    text-transform: uppercase;
+}.profile-title{
+    font-size: 20px;
+    text-transform: capitalize;
+}

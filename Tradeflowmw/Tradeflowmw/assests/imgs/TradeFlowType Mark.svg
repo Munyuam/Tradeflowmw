@@ -1,0 +1,53 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg id="Layer_1" data-name="Layer 1" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 595.28 397.93">
+  <defs>
+    <style>
+      .cls-1, .cls-2, .cls-3 {
+        stroke-width: 0px;
+      }
+
+      .cls-1, .cls-4, .cls-5, .cls-6 {
+        fill: #0c4968;
+      }
+
+      .cls-7 {
+        font-family: Sora-Bold, Sora;
+        font-size: 92.52px;
+        font-weight: 700;
+      }
+
+      .cls-2, .cls-8, .cls-9, .cls-10 {
+        fill: #44c1f2;
+      }
+
+      .cls-4 {
+        letter-spacing: 0em;
+      }
+
+      .cls-3 {
+        fill: #3088bf;
+      }
+
+      .cls-8 {
+        letter-spacing: -.01em;
+      }
+
+      .cls-5 {
+        letter-spacing: -.03em;
+      }
+
+      .cls-10 {
+        letter-spacing: 0em;
+      }
+    </style>
+  </defs>
+  <g>
+    <path class="cls-3" d="m395.04,110.95v43.96s-.03.05-.07.05h-59.17c-4.44,0-8.48,1.81-11.4,4.73-2.9,2.92-4.71,6.96-4.71,11.4,0,8.33,6.76,15.07,15.07,15.07h50.32s.07.03.07.07v44.08s-.03.05-.07.05h-80.57c-15.98,0-28.92-12.94-28.92-28.91v-30.43c0-8.87-7.18-16.06-16.06-16.06h-59.24s-.05-.02-.05-.05v-43.96s.02-.07.05-.07h59.24c8.89,0,16.06-7.19,16.06-16.06v-59.24s.02-.07.05-.07h43.98s.07.03.07.07v59.19c0,8.9,7.21,16.11,16.11,16.11h59.17s.07.03.07.07Z"/>
+    <path class="cls-2" d="m275.59,79.7v15.12c0,8.87-7.18,16.06-16.06,16.06h-15.09l-31.25-31.25,31.17-31.17,31.24,31.24Z"/>
+    <g>
+      <path class="cls-1" d="m275.59,171.03v15.12l-31.22,31.22-31.19-31.19,31.22-31.22h15.12c8.89,0,16.06,7.19,16.06,16.06Z"/>
+      <path class="cls-1" d="m382.11,79.64l-31.25,31.25h-15.11c-8.87,0-16.06-7.19-16.06-16.06v-15.14l31.24-31.24,31.19,31.19Z"/>
+    </g>
+  </g>
+  <text class="cls-7" transform="translate(48.07 342.1)"><tspan class="cls-5" x="0" y="0">T</tspan><tspan class="cls-4" x="54.13" y="0">r</tspan><tspan class="cls-6" x="92.8" y="0">ade</tspan><tspan class="cls-10" x="270.53" y="0">F</tspan><tspan class="cls-9" x="322.9" y="0">l</tspan><tspan class="cls-8" x="352.04" y="0">o</tspan><tspan class="cls-9" x="413.85" y="0">w</tspan></text>
+</svg>
